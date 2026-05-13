@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+.npm
+.npmrc
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Build directories
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Python
+*.py[cod]
+__pycache__/
+*.pyo
+*.pyd
+venv/
+env/
+ENV/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+.env
